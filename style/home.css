@@ -13,12 +13,13 @@ body {
 
 .navbar {
     display: flex;
-    background-color: aquamarine;
+    background-color: #0f2a24;
     top: 0;
     z-index: 100;
     position: sticky;
     padding: 16px 24px;
     justify-content: center ;
+    border-bottom: 2px solid#d8c28a;
 }
 
 .nav-menu {
@@ -37,10 +38,24 @@ body {
     font-family: 'Times New Roman', Times, serif;
 }
 
-.btn-1-beranda{
+.tag-beranda{
+    border: 5px solid #d8c28a;
     border-radius: 5px;
-    border: 1.5px solid black;
+    font-size: small;
+}
+
+.btn-beranda-1{
+    border-radius: 5px;
+    border: 1.5px solid #d8c28a;
     padding: 6px 12px;
-    color: aqua;
+    color: #f2eee3;
     text-decoration: none;
+}
+
+.btn-beranda-2 {
+    border-radius: 5px;
+    border: 1.5px solid #d8c28a;
+    padding: 6px 12px;
+    color: #f2eee3;
+    text-decoration: none;   
 }
