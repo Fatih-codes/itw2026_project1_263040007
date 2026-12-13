@@ -1,16 +1,16 @@
-# README.md
 # Nama Website
 - Nama : Alfatih Faiq Rahman
 - NIM : 263040007
-- Kelas : Teknik Informatika A
-- Live : https://username.github.io/itw2026_project1_[nim]/
+- Kelas : A Teknik Informatika
+- Live : https://Fatih-codes.github.io/itw2026_project2_263040007/
 ## Deskripsi
-
-
-
-
-color hex : latar = #0f2a24
-            Permukaan = #173b32
-            Teks = #f2eee3
-            aksen = #d8c28a
-            redup = #8fa39b
+Penjelasan singkat tentang website ini.
+## Client brief (khusus Project 2)
+## Desain
+- Palet warna : ... (dan alasannya)
+- Font : ... (dan alasannya)
+## Kredit aset
+- Foto hero oleh ... dari Unsplash (link)
+## AI Log (lihat Bagian 5)
+## Bonus yang diklaim (lihat Bagian 8)
+- Dark mode: css/style.css, baris 120–160
