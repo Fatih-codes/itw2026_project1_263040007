@@ -9,7 +9,11 @@
 </head>
 <body>
     <header class="navbar">
-        <button class="hamburger" id="hamburger-btn" aria-label="Buka menu navigasi" aria-expanded="false"></button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
          <nav aria-label="Navigasi Utama">
             <ul class="menu" id="nav-menu">
                 <li><a href="#beranda">Beranda</a></li>
@@ -25,12 +29,14 @@
     <main>
         <section id="beranda">
             <div class="pembungkus-beranda">
-            <p>Halo, saya</p>
+            <p class="sapaan">Halo, saya</p>
             <h1>Alfatih Faiq Rahman</h1>
-            <p class="">Mahasiswa Teknik Informatika <a href="https://teknik.unpas.ac.id/" target="_blank" rel="noopener noreferrer">FT Unpas</a></p>
+            <p class="role-p">Mahasiswa Teknik Informatika <a href="https://teknik.unpas.ac.id/" target="_blank" rel="noopener noreferrer" class="kampus-link">FT Unpas</a></p>
             <p class="">Saya adalah seorang pengembang website yang memiliki ketertarikan pada teknologi, pengembangan aplikasi, dan inovasi digita</p>
-            <a href="" class="">Hubingi Saya</a>
-            <a href="" class="">Proyek</a>
+            <div class="btn-g">
+            <a href="kontak" class="link-hub">Hubungi Saya</a>
+            <a href="karya" class="link-kar">Karya</a>
+            </div>
             </div>
             <div class="beranda-poto">
             <div class="background-poto"></div>
