@@ -48,36 +48,95 @@ header {
 }
 
 .beranda {
-    margin-top: 20px;
-    padding: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 20px auto 0 auto;
+    padding: 100px 40px;
+}
+
+.teks-beranda {
+    flex: 1;
+    max-width: 600px; /* Menahan teks agar tidak melebar ke area foto */
+    text-align: left;
 }
 
 .sapaan {
     color: brown;
     font-weight: bold;
     font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.nama {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.deskripsi {
+    line-height: 1.6;
+}
+
+.tagline {
+    font-size: large;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.btn {
+    display: flex;
+    gap: 15px;
 }
 
 .btn1 {
     display: inline-block;
-    padding: 10px 20px;
+    padding: 10px 24px;
     color: aliceblue;
     background-color: green;
     border-radius: 45px;
     text-decoration: none;
     cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .btn2 {
     display: inline-block;
-    border-radius: 20px;
-    padding: 10px 20px;
+    border-radius: 45px;
+    padding: 10px 24px;
     text-decoration: none;
     background-color: yellowgreen;
     color: aliceblue;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-.btn1 :hover {
-   color: #17963d;
-   transform: translateY(-2px);
+.btn1:hover, .btn2:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.foto-beranda {
+    flex-shrink: 0;               
+}
+
+.foto-beranda img {
+    width: 300px;                 
+    height: 300px;               
+    object-fit: cover;            
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+    .beranda {
+        flex-direction: column-reverse;
+        padding: 60px 20px;
+        text-align: left;
+    }
+
+    .foto-beranda img {
+        width: 220px;
+        height: 220px;
+    }
 }
