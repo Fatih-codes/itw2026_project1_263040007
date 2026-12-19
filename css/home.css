@@ -1,0 +1,83 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:lightgray;
+    height: 10000px;
+}
+
+header {
+    position: sticky; 
+    top: 50px; 
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar {
+    width: fit-content; 
+    max-width: 90%;     
+    margin: 0 auto;      
+    background-color: rgba(23, 150, 61, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(5, 179, 185, 0.1);
+    padding: 12px 32px; 
+    border-radius: 45px; 
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-list a {
+    display: inline-block;
+    text-decoration: none;
+    color: white; 
+    transition: color 0.3s ease, transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.nav-list a:hover {
+   color: #17963d;
+   transform: translateY(-2px);
+}
+
+.beranda {
+    margin-top: 20px;
+    padding: 100px;
+}
+
+.sapaan {
+    color: brown;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.btn1 {
+    display: inline-block;
+    padding: 10px 20px;
+    color: aliceblue;
+    background-color: green;
+    border-radius: 45px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn2 {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: yellowgreen;
+    color: aliceblue;
+}
+
+.btn1 :hover {
+   color: #17963d;
+   transform: translateY(-2px);
+}
