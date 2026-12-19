@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     padding: 0;
     box-sizing: border-box;
@@ -14,6 +18,10 @@ header {
     left: 0;
     width: 100%;
     z-index: 1000;
+}
+
+section {
+    scroll-margin-top: 75px;
 }
 
 .navbar {
@@ -59,8 +67,30 @@ header {
 
 .teks-beranda {
     flex: 1;
-    max-width: 600px; /* Menahan teks agar tidak melebar ke area foto */
+    max-width: 600px; 
     text-align: left;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #147a32;
+    background-color: rgba(23, 150, 61, 0.12);
+    border: 1px solid rgba(23, 150, 61, 0.3);
+    border-radius: 50px;
+}
+
+.status {
+    width: 8px;
+    height: 8px;
+    background-color: #17963d;
+    border-radius: 50%;
+    display: inline-block;
 }
 
 .sapaan {
@@ -80,7 +110,7 @@ header {
 }
 
 .tagline {
-    font-size: large;
+    font-size: 20px;
     font-weight: bold;
     margin: 20px 0;
 }
@@ -139,4 +169,28 @@ header {
         width: 220px;
         height: 220px;
     }
+}
+
+.tentang {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.header-tentang {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.sub-judul {
+    font-size: 14px;
+    font-weight: 600;
+    color: #17963d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tentang-header h2 {
+    font-size: 32px;
+    margin-top: 8px;
 }
