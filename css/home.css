@@ -485,6 +485,21 @@ section {
     color: #17963d;
 }
 
+.link-karya {
+    display: inline-block;
+    margin-top: 15px;
+    color: #17963d;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.link-karya:hover {
+    color: #11752f;
+    transform: translateX(4px);
+}
+
 .kemampuan {
     max-width: 1200px;
     margin: 0 auto;
@@ -685,29 +700,36 @@ section {
 
 .konten-kontak {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+    align-items: start;
 }
 
 .pesan-kontak {
-    padding: 35px;
-    background-color: #e5efe5;
-    border-radius: 25px;
-    border: 1px solid rgba(23, 150, 61, 0.1);
+    position: relative;
+    overflow: hidden;
+    padding: 38px;
+    background:
+        radial-gradient(circle at top right, rgba(23, 150, 61, 0.16), transparent 55%),
+        #e5efe5;
+    border-radius: 26px;
+    border: 1px solid rgba(23, 150, 61, 0.16);
+    box-shadow: 0 18px 40px -28px rgba(38, 56, 44, 0.45);
 }
 
 .pesan-kontak h3 {
     font-size: 30px;
-    line-height: 1.3;
-    margin-bottom: 15px;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    color: #1f3325;
+    margin-bottom: 14px;
 }
 
 .pesan-kontak p {
-    color: #718076;
+    color: #5c6f63;
     font-size: 14px;
-    line-height: 1.9;
-    margin-bottom: 25px;
+    line-height: 1.8;
+    margin-bottom: 26px;
 }
 
 .daftar-kontak {
@@ -720,67 +742,184 @@ section {
     display: flex;
     align-items: center;
     gap: 15px;
-    padding: 17px;
-    background-color: rgba(255, 255, 255, 0.65);
-    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 16px 18px;
+    background-color: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(23, 150, 61, 0.14);
     border-radius: 16px;
     text-decoration: none;
-    transition: transform 0.3s ease, background-color 0.3s ease;
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .item-kontak:hover {
-    transform: translateX(5px);
-    background-color: rgba(23, 150, 61, 0.08);
+    transform: translateX(6px);
+    background-color: #ffffff;
+    border-color: rgba(23, 150, 61, 0.35);
+    box-shadow: 0 10px 24px -18px rgba(23, 150, 61, 0.65);
 }
 
+.item-kontak:hover .panah-kontak {
+    transform: translate(3px, -3px);
+}
 
 .item-kontak div {
     flex: 1;
     display: flex;
     flex-direction: column;
+    gap: 2px;
 }
 
 .item-kontak div span {
-    color: #8a978e;
+    color: #6f8075;
     font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
 }
 
 .item-kontak strong {
-    color: #344b39;
-    font-size: 13px;
+    color: #243b2a;
+    font-size: 14px;
     overflow-wrap: anywhere;
 }
 
 .panah-kontak {
     color: #17963d;
-    font-size: 20px;
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+.form-kontak {
+    padding: 38px;
+    background-color: #ffffff;
+    border: 1px solid rgba(23, 150, 61, 0.14);
+    border-radius: 26px;
+    box-shadow: 0 20px 45px -30px rgba(38, 56, 44, 0.35);
+}
+
+.form-kontak h3 {
+    font-size: 25px;
+    letter-spacing: -0.015em;
+    color: #1f3325;
+    margin-bottom: 6px;
+}
+
+.form-kontak > p {
+    color: #697a6f;
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.grup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 18px;
+}
+
+.grup-form label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2b4231;
+}
+
+.grup-form input,
+.grup-form textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1px solid rgba(38, 56, 44, 0.16);
+    border-radius: 13px;
+    background-color: #f7faf7;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: #243b2a;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.grup-form input:focus,
+.grup-form textarea:focus {
+    background-color: #ffffff;
+    border-color: #17963d;
+    box-shadow: 0 0 0 4px rgba(23, 150, 61, 0.14);
+}
+
+.grup-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-kirim {
+    width: 100%;
+    padding: 15px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #17963d 0%, #127c32 100%);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 12px 24px -14px rgba(23, 150, 61, 0.85);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn-kirim:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 16px 28px -14px rgba(23, 150, 61, 0.95);
+}
+
+.btn-kirim:active {
+    transform: scale(0.99);
 }
 
 .footer {
-    padding: 45px 20px;
-    background-color: #26382c;
-    color: white;
+    padding: 52px 24px 40px;
+    background: linear-gradient(180deg, #26382c 0%, #1c2a21 100%);
+    color: #ffffff;
     text-align: center;
+    border-top: 1px solid rgba(131, 201, 148, 0.18);
 }
 
 .footer-logo {
-    font-size: 30px;
-    font-weight: bold;
-    letter-spacing: 2px;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background-color: rgba(131, 201, 148, 0.12);
+    border: 1px solid rgba(131, 201, 148, 0.25);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 3px;
     color: #83c994;
 }
 
 .footer p {
-    font-size: 13px;
-    color: #c1d0c4;
-    margin: 8px 0 20px;
+    font-size: 13.5px;
+    color: #c8d7cb;
+    margin: 14px 0 22px;
 }
 
 .footer span {
-    font-size: 11px;
-    color: #a2b5a6;
+    display: block;
+    font-size: 11.5px;
+    color: #9cb0a1;
 }
 
+@media (max-width: 860px) {
+    .kontak {
+        padding: 72px 20px;
+    }
+
+    .konten-kontak {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .pesan-kontak,
+    .form-kontak {
+        padding: 26px;
+    }
+}
 @media (max-width: 900px) {
     .nav-list {
         gap: 18px;
@@ -815,6 +954,11 @@ section {
         grid-template-columns: 1fr;
         gap: 15px;
     }
+
+    .konten-kontak {
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
 }
 
 @media (max-width: 600px) {
