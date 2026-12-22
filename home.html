@@ -11,6 +11,12 @@
 <body>
     <header>
         <nav class="navbar">
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden>
+            <label for="nav-toggle" class="hamburger" aria-label="Buka menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
             <ul class="nav-list">
                 <li><a href="#beranda">Beranda</a></li>
                 <li><a href="#tentang">Tentang</a></li>
@@ -198,9 +204,9 @@
                             <span class="status-karya">Selesai</span>
                             <span class="rilis-karya">Rilis Januari 2027</span>
                             <a href="http://203.194.115.120" class="link-karya" target="_blank"
-                            rel="noopener noreferrer">
-                            Lihat Website
-                        </a>
+                                rel="noopener noreferrer">
+                                Lihat Website
+                            </a>
                         </div>
                     </div>
                 </article>
@@ -211,8 +217,9 @@
                 <h2>Kemampuan</h2>
                 <p>Teknologi dan perangkat yang saya pelajari untuk mendukung proses pengembangan digital.</p>
             </div>
+
             <div class="konten-kemampuan">
-                <div class="kategori-kemampuan">
+                <div class="kategori-kemampuan kartu-stack stack-1">
                     <div class="judul-kemampuan">
                         <h3>Frontend Development</h3>
                     </div>
@@ -246,7 +253,8 @@
                         </div>
                     </div>
                 </div>
-                <div class="kategori-kemampuan">
+
+                <div class="kategori-kemampuan kartu-stack stack-2">
                     <div class="judul-kemampuan">
                         <h3>Backend Development</h3>
                     </div>
@@ -280,9 +288,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="kategori-kemampuan">
+
+                <div class="kategori-kemampuan kartu-stack stack-3">
                     <div class="judul-kemampuan">
-                        <h3>Alat & Aplikasi</h3>
+                        <h3>Alat &amp; Aplikasi</h3>
                     </div>
                     <div class="daftar-tools">
                         <span>Visual Studio Code</span>
