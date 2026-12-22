@@ -1,4 +1,3 @@
-
 html {
     scroll-behavior: smooth;
 }
@@ -469,6 +468,23 @@ section {
     width: 100%;
 }
 
+.info-karya {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.rilis-karya {
+    display: inline-block;
+    background-color: rgba(23, 150, 61, 0.08);
+    border-radius: 15px;
+    padding: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #17963d;
+}
+
 .kemampuan {
     max-width: 1200px;
     margin: 0 auto;
@@ -494,19 +510,6 @@ section {
     align-items: center;
     gap: 15px;
     margin-bottom: 28px;
-}
-
-.judul-kemampuan span {
-    width: 35px;
-    height: 35px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: rgba(23, 150, 61, 0.12);
-    color: #17963d;
-    border-radius: 10px;
-    font-size: 12px;
-    font-weight: bold;
 }
 
 .judul-kemampuan h3 {
@@ -549,27 +552,27 @@ section {
 }
 
 .progress-html {
-    width: 45%;
+    width: 85%;
 }
 
 .progress-css {
-    width: 40%;
+    width: 75%;
 }
 
 .progress-js {
-    width: 15%;
+    width: 40%;
 }
 
 .progress-php {
-    width: 20%;
+    width: 65%;
 }
 
 .progress-laravel {
-    width: 15%;
+    width: 55%;
 }
 
 .progress-mysql {
-    width: 20%;
+    width: 60%;
 }
 
 .daftar-tools {
@@ -730,19 +733,6 @@ section {
     background-color: rgba(23, 150, 61, 0.08);
 }
 
-.ikon-kontak {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    flex-shrink: 0;
-    background-color: rgba(23, 150, 61, 0.12);
-    color: #147a32;
-    border-radius: 12px;
-    font-size: 12px;
-    font-weight: bold;
-}
 
 .item-kontak div {
     flex: 1;
