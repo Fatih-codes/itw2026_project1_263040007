@@ -114,7 +114,7 @@ section {
 .status {
     width: 8px;
     height: 8px;
-    background-color: #17963d;
+    background-color: #17963d;  
     border-radius: 50%;
     display: inline-block;
 }
