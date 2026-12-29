@@ -838,7 +838,7 @@ section {
     padding: 15px 22px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     border: none;
     border-radius: 14px;
     background: linear-gradient(135deg, #17963d 0%, #127c32 100%);
