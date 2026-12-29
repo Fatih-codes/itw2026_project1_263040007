@@ -749,7 +749,7 @@ section {
     box-shadow: 0 10px 24px -18px rgba(23, 150, 61, 0.65);
 }
 
-.item-kontak:hover .panah-kontak {
+.item-kontak:hover {
     transform: translate(3px, -3px);
 }
 
@@ -771,12 +771,6 @@ section {
     color: #243b2a;
     font-size: 14px;
     overflow-wrap: anywhere;
-}
-
-.panah-kontak {
-    color: #17963d;
-    font-size: 18px;
-    transition: transform 0.25s ease;
 }
 
 .form-kontak {
