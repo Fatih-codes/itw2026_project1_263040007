@@ -470,16 +470,6 @@ section {
     gap: 10px;
 }
 
-.rilis-karya {
-    display: inline-block;
-    background-color: rgba(23, 150, 61, 0.08);
-    border-radius: 15px;
-    padding: 5px;
-    font-size: 10px;
-    font-weight: bold;
-    color: #17963d;
-}
-
 .link-karya {
     display: inline-block;
     margin-top: 15px;
@@ -562,15 +552,15 @@ section {
 }
 
 .progress-html {
-    width: 85%;
+    width: 60%;
 }
 
 .progress-css {
-    width: 75%;
+    width: 50%;
 }
 
 .progress-js {
-    width: 40%;
+    width: 10%;
 }
 
 .progress-php {
