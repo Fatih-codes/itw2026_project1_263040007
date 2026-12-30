@@ -1,5 +1,6 @@
 html {
     scroll-behavior: smooth;
+    scrollbar-color: #17963d #17963d4d;
 }
 
 * {
@@ -172,7 +173,7 @@ section {
     padding: 11px 26px;
     text-decoration: none;
     background-color: rgba(23, 150, 61, 0.1);
-    border: 1px solid rgba(23, 150, 61, 0.3);
+    border: 1px solid rgba(23, 150, 61, 0.302);
     color: #147a32;
     font-weight: 600;
     transition: background-color 0.3s ease, transform 0.3s ease;

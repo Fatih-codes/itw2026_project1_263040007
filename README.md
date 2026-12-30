@@ -3,8 +3,9 @@
 - Nama : Alfatih Faiq Rahman
 - NIM : 263040007
 - Kelas : Teknik Informatika A
-- Live : https://username.github.io/itw2026_project1_[nim]/
+- Live : 
 ## Deskripsi
+website prtofolio merupakan website portofolio pribadi yang dikemabngkan untuk memperkenalkan profoli diri,menampilkan karya dan proyek serta mendokumentasikan perjalanan pendidikan dan perkembangan dibidang teknologi 
 
 color hex : latar = #0f2a24
             Permukaan = #173b32
