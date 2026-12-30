@@ -629,7 +629,6 @@ section {
 .lingkaran-pendidikan {
     width: 22px;
     height: 22px;
-    flex-shrink: 0;
     border-radius: 50%;
     background-color: #17963d;
     border: 5px solid #d5e8d6;
